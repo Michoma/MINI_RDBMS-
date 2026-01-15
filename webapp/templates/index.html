@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MiniRDBMS Demo</title>
+</head>
+<body>
+    <h1>MiniRDBMS Web App</h1>
+
+    <form method="post">
+        <input name="id" placeholder="ID" required>
+        <input name="name" placeholder="Name" required>
+        <button type="submit">Add User</button>
+    </form>
+
+    <ul>
+    {% for u in users %}
+        <li>{{ u.id }} - {{ u.name }}</li>
+    {% endfor %}
+    </ul>
+</body>
+</html>

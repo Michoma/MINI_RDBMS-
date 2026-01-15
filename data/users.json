@@ -1,0 +1,10 @@
+{
+  "schema": {
+    "id": "INT",
+    "name": "TEXT"
+  },
+  "primary_key": "id",
+  "rows": [
+    { "id": 1, "name": "Alice" }
+  ]
+}
