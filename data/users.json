@@ -5,6 +5,21 @@
   },
   "primary_key": "id",
   "rows": [
-    { "id": 1, "name": "Alice" }
+    {
+      "id": 1,
+      "name": "Alice"
+    },
+    {
+      "id": 2,
+      "name": "Jeff"
+    },
+    {
+      "id": 3,
+      "name": "Jeff"
+    },
+    {
+      "id": 4,
+      "name": "cecil"
+    }
   ]
 }
